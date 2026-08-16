@@ -1,6 +1,6 @@
 # Ol-sou-o-Esdras-Sales-Nobre-
 
-# Olá, eu sou o [Nome do Seu Amigo]! 👋🤖
+# Olá, eu sou o Esdras Sales Nobre! 👋🤖
 
 Sou Desenvolvedor focado em **[Área de Atuação]**. Sou apaixonado por [descrever objetivo principal ou interesses de carreira].
 
