@@ -2,15 +2,12 @@
 
 # Olá, eu sou o Esdras Sales Nobre! 👋🤖
 
-Sou Desenvolvedor focado em **[Área de Atuação]**. Sou apaixonado por [descrever objetivo principal ou interesses de carreira].
+Sou estudante de Análise e Desenvolvimento de Sistemas. Sou apaixonado pela área de Ciencia de Dados e Desenvolvimento de Sistemas..
 
-Atualmente, meu foco principal é [descrever o foco atual do aprendizado ou projetos].
+Atualmente, meu foco principal é API Rest Full, Spring Data JPA.
 
 🚀 **Sobre mim**
-* 💼 **[Sua Função/Cargo]:** [Breve descrição da sua experiência ou atividades atuais].
-* 🎓 **Estudante de [Curso]** na [Instituição].
-* 🏆 **[Conquista ou Destaque]:** [Premiação, certificação ou olimpíada].
-* ⚡ **Entusiasta de** [ferramentas, IAs ou metodologias que utiliza].
+* 🎓 **Estudante de Análise e Desenvolvimento de Sistemas na Unichristus.
 
 🛠️ **Stack Tecnológico & Ferramentas**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -23,5 +20,5 @@ Atualmente, meu foco principal é [descrever o foco atual do aprendizado ou proj
 * **[Nome do Projeto 2]:** [Pequeno resumo do projeto].
 
 📫 **Como me encontrar**
-- LinkedIn: [link-do-linkedin]
-- E-mail: [seu-email]
+- LinkedIn: (https://www.linkedin.com/in/esdras-nobre-ledk07/)
+- E-mail: esdrasnobre2@gmail.com
