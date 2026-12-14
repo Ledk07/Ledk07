@@ -4,7 +4,7 @@
 
 Sou estudante de Análise e Desenvolvimento de Sistemas. Sou apaixonado pela área de Ciencia de Dados e Desenvolvimento de Sistemas..
 
-Atualmente, meu foco principal é API Rest Full, Spring Data JPA.
+Atualmente, estou focado em automatização de processos, Agentes de IA, Machine Learn.
 
 🚀 **Sobre mim**
 * 🎓 **Estudante de Análise e Desenvolvimento de Sistemas na Unichristus.
