@@ -12,8 +12,6 @@ Comecei construindo sistemas completos, com APIs em Java e interfaces em React. 
 
 - 🤖 **Agora:** estudando agentes de IA com modelos de linguagem (LLMs), machine learning e automação de processos em Python
 - 🎮 **Destaque:** criei um jogo em Python que ensina educação fiscal a estudantes do ensino médio
-- 🎯 **Procuro:** estágio em IA, machine learning ou dados
-- 💬 **Fale comigo sobre:** Python, IA, jogos educativos e APIs REST
 
 ---
 
