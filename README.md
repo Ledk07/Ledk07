@@ -55,4 +55,3 @@ Comecei construindo sistemas completos, com APIs em Java e interfaces em React. 
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ledk07&layout=compact&hide_border=true&langs_count=6" alt="Linguagens mais usadas" />
 </p>
 
-<p align="center"><i>“Aprender construindo.”</i> ⭐ Se algum projeto te ajudou, deixe uma estrela!</p>
